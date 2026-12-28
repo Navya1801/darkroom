@@ -12,11 +12,10 @@ Built for the GoStudio.ai Product Engineering Intern assignment.
 
 ## Demo
 
-<p align="center">
-  <a href="assets/upload-556bb9023021837b.mp4"><img src="assets/upload-02d74a0d909e0fa0.gif" width="100%" alt="Darkroom demo: a print develops in a darkroom tray, comes alive on a film strip, then the app makes a watercolor picture and a video and hangs them in the Gallery"></a>
-  <br>
-  <a href="assets/upload-556bb9023021837b.mp4"><b>Watch the full demo video (1 min)</b></a>
-</p>
+
+
+https://github.com/user-attachments/assets/cfa23c1c-61d8-40e2-852d-c13490e9a26b
+
 
 ## Version 1 (what's built)
 
